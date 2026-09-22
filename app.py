@@ -124,7 +124,7 @@ predicted_price = np.expm1(predicted_log_price)
 # Calculate 90% Prediction Interval (using Z-score of 1.645 for 90%)
 # Lower bound: exp(log_price - 1.645 * std)
 # Upper bound: exp(log_price + 1.645 * std)
-z_score = 1.645
+z_score = 1.96
 lower_bound_log = predicted_log_price - (z_score * residual_std)
 upper_bound_log = predicted_log_price + (z_score * residual_std)
 
